@@ -2,62 +2,57 @@ Behrouz Salimi
 
 Data Engineer | Industrial Data Intelligence & BI
 
-Data Engineer with nearly 20 years of professional experience in data engineering, business intelligence, data warehousing, and decision-support systems.
+Data Engineer with nearly 20 years of professional experience in Data Engineering, Business Intelligence, Data Warehousing, and Decision Support Systems.
 
-Focused on transforming raw data into actionable insights through analytical thinking, engineering practices, and business-oriented data solutions.
+Focused on transforming raw data into actionable insights through analytical thinking and engineering practices.
 
 Core Expertise
 
-- Data Engineering & Data Warehousing
+- Data Engineering & Data Architecture
 - Industrial Data Intelligence & Industrial IoT
 - Business Intelligence & Decision Support
 - Industry 4.0 & Industrial Analytics
-- Data Integration, ETL/ELT & Data Architecture
+- Data Warehousing & ETL/ELT
 - Data Storytelling & Visualization
 
 Selected Recent Projects
 
-The projects below represent my recent work and current technical direction, not the full scope of my professional experience.
-
-As technology continues to evolve rapidly, I focus on exploring and applying modern technologies, architectures, and engineering approaches through practical projects.
+These projects represent my recent work and current technical direction, highlighting modern technologies, architectures, and engineering approaches. They are not a complete record of my professional experience.
 
 Industrial Data Intelligence Platform (IDIP)
 
-An experimental platform demonstrating the industrial data lifecycle, from OPC UA data acquisition to processing, storage, and visualization. Uses simulated industrial data.
+Industrial data acquisition, processing, storage, and visualization using OPC UA and simulated industrial data.
 
 Behrouz Portfolio
 
-A multilingual professional portfolio built with Django, PostgreSQL, and Docker.
+Multilingual professional portfolio built with Django, PostgreSQL, and Docker.
 
 Roostayar
 
-A data-oriented platform for managing rural information.
+Data-oriented platform for managing rural information.
 
 Amvaj Sales
 
-A business intelligence and sales analytics project.
+Sales analytics and business intelligence project.
 
 Sorino
 
-A Flutter-based mobile application for event-related services.
+Flutter-based mobile application for event-related services.
 
 Technology Stack
 
-- Data: SQL, Python, PostgreSQL, Data Warehousing, ETL/ELT
-- Industrial: OPC UA, Industrial IoT, Industry 4.0
-- BI & Visualization: Power BI, Metabase, Grafana
-- Engineering: Django, Docker, Linux, Git, REST APIs
+- Data: SQL, Python, PostgreSQL
+- Industrial: OPC UA, Industrial IoT
+- BI: Power BI, Metabase, Grafana
+- Engineering: Django, Docker, Linux, Git
 
 Professional Approach
 
 From raw data to insight; from insight to decision.
 
-I focus on understanding business and operational challenges and building reliable data solutions that support better decisions.
-
 Connect
 
 - GitHub: https://github.com/behrouzsalimi
-
 - LinkedIn: https://www.linkedin.com/in/behrouz-salimi-638428440/
 
 - Website: [Soon]
